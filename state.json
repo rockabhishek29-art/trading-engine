@@ -128,31 +128,31 @@
  "signal": {
   "as_of": "2026-12-07",
   "regime": true,
-  "nifty": 25841.1,
-  "nifty_sma200": 24003.49,
+  "nifty": 25921.2,
+  "nifty_sma200": 24003.89,
   "top": [
    {
     "symbol": "DIVISLAB",
-    "ret63": 38.9
+    "ret63": 39.6
    },
    {
     "symbol": "DRREDDY",
-    "ret63": 24.2
+    "ret63": 24.3
    },
    {
     "symbol": "HDFCBANK",
-    "ret63": 23.7
+    "ret63": 24.0
    },
    {
     "symbol": "KOTAKBANK",
-    "ret63": 23.1
+    "ret63": 23.4
    },
    {
     "symbol": "BANKBARODA",
-    "ret63": 20.7
+    "ret63": 21.2
    }
   ],
   "next_rebalance": "2027-01-01"
  },
- "updated": "2026-12-07 09:37"
+ "updated": "2026-12-07 11:30"
 }
