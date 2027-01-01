@@ -1,18 +1,8 @@
 {
  "start_date": "2026-12-07",
  "capital": 10000.0,
- "cash": 3529.3186200500477,
+ "cash": 4898.04997567749,
  "holdings": {
-  "DRREDDY": {
-   "qty": 1,
-   "entry": 1433.0,
-   "date": "2026-12-07"
-  },
-  "HDFCBANK": {
-   "qty": 2,
-   "entry": 862.75,
-   "date": "2026-12-07"
-  },
   "KOTAKBANK": {
    "qty": 3,
    "entry": 520.0999755859375,
@@ -22,6 +12,11 @@
    "qty": 6,
    "entry": 290.1499938964844,
    "date": "2026-12-07"
+  },
+  "ICICIBANK": {
+   "qty": 1,
+   "entry": 1626.0,
+   "date": "2027-01-01"
   }
  },
  "history": [
@@ -114,6 +109,11 @@
    "date": "2026-12-31",
    "equity": 9842.32,
    "nifty": 25309.9
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 9803.55,
+   "nifty": 25275.5
   }
  ],
  "trades": [
@@ -152,92 +152,120 @@
    "price": 290.15,
    "pnl_pct": null,
    "note": "initial"
+  },
+  {
+   "date": "2027-01-01",
+   "symbol": "DRREDDY",
+   "side": "SELL",
+   "qty": 1,
+   "price": 1314.6,
+   "pnl_pct": -8.26,
+   "note": "monthly"
+  },
+  {
+   "date": "2027-01-01",
+   "symbol": "HDFCBANK",
+   "side": "SELL",
+   "qty": 2,
+   "price": 844.0,
+   "pnl_pct": -2.17,
+   "note": "monthly"
+  },
+  {
+   "date": "2027-01-01",
+   "symbol": "ICICIBANK",
+   "side": "BUY",
+   "qty": 1,
+   "price": 1626.0,
+   "pnl_pct": null,
+   "note": "monthly"
   }
  ],
- "last_date": "2026-12-31",
+ "last_date": "2027-01-01",
  "last_prices": {
-  "HDFCBANK": 847.9000244140625,
-  "ICICIBANK": 1623.800048828125,
-  "SBIN": 1083.0,
-  "KOTAKBANK": 521.7000122070312,
-  "AXISBANK": 1401.699951171875,
-  "INDUSINDBK": 1008.2999877929688,
-  "BANKBARODA": 289.54998779296875,
-  "BAJFINANCE": 1104.0999755859375,
-  "BAJAJFINSV": 1822.699951171875,
-  "SBILIFE": 1725.0,
-  "HDFCLIFE": 581.8499755859375,
-  "TCS": 2518.89990234375,
-  "INFY": 1086.4000244140625,
-  "HCLTECH": 1434.5,
-  "WIPRO": 185.25999450683594,
-  "TECHM": 918.0,
-  "RELIANCE": 1231.0,
-  "ONGC": 217.3300018310547,
-  "BPCL": 295.0,
-  "IOC": 147.3000030517578,
-  "NTPC": 316.0,
-  "POWERGRID": 272.8999938964844,
-  "TATAPOWER": 321.0,
-  "MARUTI": 12878.0,
-  "M&M": 3480.300048828125,
-  "BAJAJ-AUTO": 10840.0,
-  "EICHERMOT": 8485.5,
-  "HEROMOTOCO": 5330.0,
-  "HINDUNILVR": 2122.0,
-  "ITC": 296.29998779296875,
-  "NESTLEIND": 1283.800048828125,
-  "BRITANNIA": 4594.39990234375,
-  "TATACONSUM": 1083.0999755859375,
-  "TATASTEEL": 156.8000030517578,
-  "JSWSTEEL": 1307.0999755859375,
-  "HINDALCO": 908.9500122070312,
-  "COALINDIA": 387.0,
-  "VEDL": 229.0,
-  "SUNPHARMA": 2136.0,
-  "DRREDDY": 1314.800048828125,
-  "CIPLA": 1513.5,
-  "DIVISLAB": 13080.0,
-  "LT": 4200.0,
-  "ULTRACEMCO": 11590.0,
-  "GRASIM": 3120.199951171875,
-  "ADANIPORTS": 1858.0,
-  "TITAN": 4721.0,
-  "ASIANPAINT": 2451.10009765625,
-  "BHARTIARTL": 1962.0,
-  "ADANIENT": 2248.5
+  "HDFCBANK": 842.5,
+  "ICICIBANK": 1627.4000244140625,
+  "SBIN": 1070.0,
+  "KOTAKBANK": 519.0999755859375,
+  "AXISBANK": 1423.199951171875,
+  "INDUSINDBK": 1004.5,
+  "BANKBARODA": 286.79998779296875,
+  "BAJFINANCE": 1102.0,
+  "BAJAJFINSV": 1804.9000244140625,
+  "SBILIFE": 1677.699951171875,
+  "HDFCLIFE": 575.0,
+  "TCS": 2506.0,
+  "INFY": 1074.0,
+  "HCLTECH": 1418.0,
+  "WIPRO": 184.0,
+  "TECHM": 914.5,
+  "RELIANCE": 1230.699951171875,
+  "ONGC": 216.64999389648438,
+  "BPCL": 288.79998779296875,
+  "IOC": 144.7100067138672,
+  "NTPC": 315.8999938964844,
+  "POWERGRID": 272.25,
+  "TATAPOWER": 324.75,
+  "MARUTI": 13000.0,
+  "M&M": 3467.300048828125,
+  "BAJAJ-AUTO": 10845.0,
+  "EICHERMOT": 8846.0,
+  "HEROMOTOCO": 5260.0,
+  "HINDUNILVR": 2134.800048828125,
+  "ITC": 297.25,
+  "NESTLEIND": 1310.0,
+  "BRITANNIA": 4599.0,
+  "TATACONSUM": 1088.0999755859375,
+  "TATASTEEL": 155.1999969482422,
+  "JSWSTEEL": 1296.699951171875,
+  "HINDALCO": 906.0,
+  "COALINDIA": 390.0,
+  "VEDL": 225.05999755859375,
+  "SUNPHARMA": 2139.0,
+  "DRREDDY": 1313.800048828125,
+  "CIPLA": 1482.0999755859375,
+  "DIVISLAB": 13097.0,
+  "LT": 4193.5,
+  "ULTRACEMCO": 11529.0,
+  "GRASIM": 3132.0,
+  "ADANIPORTS": 1817.9000244140625,
+  "TITAN": 4750.0,
+  "ASIANPAINT": 2451.0,
+  "BHARTIARTL": 1963.0999755859375,
+  "ADANIENT": 2237.0
  },
  "skipped": [
-  "DIVISLAB"
+  "DIVISLAB",
+  "TCS"
  ],
  "signal": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "regime": true,
-  "nifty": 25309.9,
-  "nifty_sma200": 24033.38,
+  "nifty": 25275.5,
+  "nifty_sma200": 24038.45,
   "top": [
    {
     "symbol": "DIVISLAB",
-    "ret63": 37.0
+    "ret63": 38.9
    },
    {
     "symbol": "KOTAKBANK",
-    "ret63": 29.9
+    "ret63": 27.9
    },
    {
     "symbol": "BANKBARODA",
-    "ret63": 27.3
+    "ret63": 26.0
    },
    {
     "symbol": "ICICIBANK",
-    "ret63": 24.7
+    "ret63": 25.9
    },
    {
     "symbol": "TCS",
-    "ret63": 22.3
+    "ret63": 24.0
    }
   ],
-  "next_rebalance": "2027-01-01"
+  "next_rebalance": "2027-02-01"
  },
- "updated": "2026-12-31 11:10"
+ "updated": "2027-01-01 11:10"
 }
